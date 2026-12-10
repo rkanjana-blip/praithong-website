@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ไพรทอง สมุนไพรปิดผมขาว - ธรรมชาติ 100% อ่อนโยนต่อเส้นผมและหนังศีรษะ</title>
+  <meta name="description" content="ไพรทอง สมุนไพรปิดผมขาว เฮนน่าผสมสมุนไพร 9 ชนิด ผงอินดิโก้ ผงดอกชบา ผงว่านหางจระเข้ และผงคาเซียอิทาลิกา ไร้สารเคมีอันตราย">
+  <style>
+    :root {
+      --primary: #2e5a36;
+      --primary-dark: #1f3f25;
+      --accent: #b8860b;
+      --bg-light: #f8f9f5;
+      --text-dark: #2c2c2c;
+      --text-muted: #5a5a5a;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Sarabun", "Segoe UI", Roboto, sans-serif;
+      color: var(--text-dark);
+      background-color: var(--white);
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background-color: var(--white);
+      border-bottom: 1px solid #e5e8e0;
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #eef3ea 0%, #dce7d5 100%);
+      padding: 4.5rem 5%;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background-color: var(--primary);
+      color: var(--white);
+      padding: 0.3rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      color: var(--primary-dark);
+      margin-bottom: 1rem;
+      line-height: 1.3;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 2rem;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.85rem 1.8rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background-color 0.2s;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-dark);
+    }
+
+    .btn-line {
+      background-color: #06c755;
+      color: var(--white);
+    }
+
+    .btn-line:hover {
+      background-color: #05a847;
+    }
+
+    /* Section General */
+    section {
+      padding: 4rem 5%;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.75rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--text-muted);
+      margin-bottom: 2.5rem;
+    }
+
+    /* Products Grid */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--bg-light);
+      border: 1px solid #e2e8dc;
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-tag {
+      font-size: 0.8rem;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.6rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+    }
+
+    .card-note {
+      font-size: 0.85rem;
+      background: var(--white);
+      padding: 0.6rem 0.8rem;
+      border-radius: 6px;
+      border-left: 3px solid var(--primary);
+      color: var(--text-dark);
+    }
+
+    /* Usage Tips */
+    .tips-box {
+      background-color: var(--bg-light);
+      border-radius: 12px;
+      padding: 2rem;
+      border: 1px solid #e2e8dc;
+    }
+
+    .tips-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .tips-list li {
+      background: var(--white);
+      padding: 1.2rem;
+      border-radius: 8px;
+    }
+
+    .tips-list strong {
+      display: block;
+      color: var(--primary);
+      margin-bottom: 0.3rem;
+    }
+
+    /* Channels */
+    .channels {
+      text-align: center;
+      background-color: #f3f6ef;
+      border-radius: 16px;
+      padding: 3rem 1.5rem;
+    }
+
+    .channel-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 1.5rem;
+    }
+
+    .channel-pill {
+      background: var(--white);
+      border: 1px solid #d5dfd0;
+      color: var(--primary-dark);
+      padding: 0.65rem 1.3rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .channel-pill:hover {
+      background: var(--primary);
+      color: var(--white);
+      border-color: var(--primary);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--primary-dark);
+      color: #d8e2d5;
+      text-align: center;
+      padding: 2rem 5%;
+      font-size: 0.9rem;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.7rem; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#" class="logo">ไพรทอง <span>Praithong</span></a>
+    <nav>
+      <a href="#products">สินค้าสมุนไพร</a>
+      <a href="#howto">เคล็ดลับการใช้</a>
+      <a href="#contact">สั่งซื้อ / ติดต่อ</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <span class="hero-badge">สมุนไพรธรรมชาติ • ไร้สารเคมี</span>
+    <h1>ไพรทอง สมุนไพรปิดผมขาว<br>ดูแลเส้นผมอย่างอ่อนโยนจากธรรมชาติ</h1>
+    <p>ผสานคุณค่าสมุนไพรแท้คัดพิเศษ ปิดผมขาวแนบสนิท พร้อมบำรุงรากผมและหนังศีรษะให้นุ่มสลวย เงางาม ไม่แสบ ไม่ฉุน</p>
+    <div class="btn-group">
+      <a href="#products" class="btn btn-primary">ดูรายการสมุนไพร</a>
+      <a href="https://line.me/R/ti/p/@praithong" target="_blank" rel="noopener" class="btn btn-line">สอบถาม / สั่งซื้อทาง LINE @praithong</a>
+    </div>
+  </div>
+
+  <section id="products">
+    <h2 class="section-title">ผลิตภัณฑ์สมุนไพรไพรทอง</h2>
+    <p class="section-subtitle">เลือกใช้เดี่ยวหรือจับคู่เซตเพื่อเฉดสีและผลลัพธ์ที่เหมาะกับเส้นผมของคุณ</p>
+
+    <div class="products-grid">
+      <div class="card">
+        <div>
+          <div class="card-tag">สูตรขายดี • โทนน้ำตาลแดงธรรมชาติ</div>
+          <h3>เฮนน่าผสมสมุนไพร 9 ชนิด</h3>
+          <p>สมุนไพรหลักสำหรับปิดผมขาวให้ประกายสีน้ำตาลแดง พร้อมสมุนไพรบำรุงรวม 9 ชนิด ช่วยให้ผมนุ่มมีน้ำหนัก</p>
+        </div>
+        <div class="card-note">สามารถผสมน้ำอุ่นหมักทิ้งไว้ก่อนใช้งานได้นานสูงสุด 24 ชั่วโมง เพื่อให้สีออกชัดเจน</div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-tag">ปรับโทนเข้ม • น้ำตาลเข้มถึงดำธรรมชาติ</div>
+          <h3>ผงอินดิโก้ (Indigo Powder)</h3>
+          <p>ใช้คู่กับเฮนน่าเพื่อปรับเฉดสีผมให้เข้มขึ้นเป็นสีน้ำตาลเข้มหรือดำธรรมชาติ ปราศจากสารเคมี</p>
+        </div>
+        <div class="card-note">ข้อแนะนำ: ผสมน้ำแล้วควรพอกผมทันที ห้ามหมักทิ้งไว้ในภาชนะ</div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-tag">บำรุงล้ำลึก • จัดเซตราคาพิเศษ</div>
+          <h3>ผงดอกชบา (Hibiscus Powder)</h3>
+          <p>อุดมด้วยสารบำรุงธรรมชาติ ช่วยเพิ่มความชุ่มชื้น ลดผมขาดหลุดร่วง และช่วยให้สีสมุนไพรติดทนนานขึ้น</p>
+        </div>
+        <div class="card-note">เหมาะสำหรับผสมร่วมกับเฮนน่าหรือหมักบำรุงเส้นผม</div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-tag">ฟื้นฟูและเพิ่มความเงางาม</div>
+          <h3>ผงว่านหางจระเข้ & ผงคาเซียอิทาลิกา</h3>
+          <p>ผงว่านหางจระเข้ช่วยเติมความชุ่มชื้นให้หนังศีรษะ ส่วนผงคาเซียอิทาลิกา (เฮนน่าใส) ช่วยเคลือบเงาเส้นผมให้แข็งแรงโดยไม่เปลี่ยนสีผม</p>
+        </div>
+        <div class="card-note">ใช้ผสมในสูตรหมักผมเพื่อลดความแห้งกระด้างหลังทำสี</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="howto">
+    <h2 class="section-title">ข้อควรรู้ก่อนใช้สมุนไพรปิดผมขาว</h2>
+    <p class="section-subtitle">เทคนิคง่ายๆ เพื่อให้ได้สีผมที่สวยและติดทนนานที่สุด</p>
+
+    <div class="tips-box">
+      <ul class="tips-list">
+        <li>
+          <strong>1. สระผมให้สะอาดก่อนหมัก</strong>
+          สระผมด้วยแชมพูให้สะอาดโดยไม่ต้องลงครีมนวดผม เพื่อเปิดเกล็ดผมให้สมุนไพรเกาะติดเส้นผมได้เต็มที่
+        </li>
+        <li>
+          <strong>2. แยกวิธีผสมเฮนน่าและอินดิโก้</strong>
+          ผงเฮนน่าสามารถผสมน้ำพักไว้ล่วงหน้าได้ถึง 24 ชั่วโมง ส่วนผงอินดิโก้ต้องผสมน้ำแล้วทาลงบนเส้นผมทันที
+        </li>
+        <li>
+          <strong>3. ระยะเวลาการหมักผม</strong>
+          คลุมด้วยหมวกคลุมผมทิ้งไว้ประมาณ 1–2 ชั่วโมง แล้วล้างออกด้วยน้ำสะอาด (งดใช้แชมพูในวันแรกเพื่อให้สีเซตตัว)
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="channels">
+      <h2 class="section-title">ช่องทางสั่งซื้อและปรึกษาปัญหาผมขาว</h2>
+      <p>ทักแชทสอบถามวิธีผสมให้เหมาะกับสภาพเส้นผมของคุณได้ทุกช่องทาง</p>
+      <div class="channel-links">
+        <a href="https://line.me/R/ti/p/@praithong" target="_blank" rel="noopener" class="channel-pill">LINE Official: @praithong</a>
+        <a href="https://www.facebook.com/BuyPraithong" target="_blank" rel="noopener" class="channel-pill">Facebook: BuyPraithong</a>
+        <a href="https://www.tiktok.com/@praithong" target="_blank" rel="noopener" class="channel-pill">TikTok: @praithong</a>
+        <a href="https://shopee.co.th" target="_blank" rel="noopener" class="channel-pill">Shopee</a>
+        <a href="https://www.lazada.co.th" target="_blank" rel="noopener" class="channel-pill">Lazada</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 บริษัท ไพรทอง เอ็นเตอร์ไพรส์ จำกัด (Praithong Enterprise Co., Ltd.) สงวนลิขสิทธิ์</p>
+  </footer>
+
+</body>
+</html>
